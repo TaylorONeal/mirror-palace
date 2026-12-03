@@ -1,8 +1,63 @@
 # Mirror Palace
 
-### A cognitive framework toolkit that teaches AI agents how *you* work — so they can help you work better.
+**A plain-text library of 49 frameworks that helps an agent notice your patterns early and offer the right help at the right moment.**
 
 > **Security-first public-repo rule:** This repository contains only generalized framework content. Personal/user-specific data must remain segregated in private systems and never be committed here.
+
+<p align="center">
+  <img src="docs/visuals/01.webp" width="200" alt="Notice the signal, meet it early: signal, pattern, anticipation, guidance.">
+  <img src="docs/visuals/02.webp" width="200" alt="One snooze is noise, three is a pattern: a signal log with confidence rising from 35 to 82.">
+  <img src="docs/visuals/03.webp" width="200" alt="Anticipation: a confirmed pattern's early signs this week, and prep offered today.">
+  <img src="docs/visuals/04.webp" width="200" alt="How you are sets how it talks: calm, activated, flat and energized each get a different response.">
+</p>
+<p align="center">
+  <img src="docs/visuals/05.webp" width="200" alt="Pick the shape of the answer first: seven response shapes, with fix the system picked.">
+  <img src="docs/visuals/06.webp" width="200" alt="The right framework in the right order: the overthinking route in five steps.">
+  <img src="docs/visuals/07.webp" width="200" alt="A two-minute morning read: life areas, one thing to watch, and a yes or skip before anything is remembered.">
+  <img src="docs/visuals/08.webp" width="200" alt="Hand the link to your agent: a copyable line and what a good agent does with it.">
+</p>
+<p align="center"><sub>Sample case. Every name and entry in these frames is invented.</sub></p>
+
+---
+
+## What it does
+
+Most help shows up after the fact. You notice the slump on Sunday night, the skipped workouts once the month is gone, the argument after it happened again. Mirror Palace gives an agent a way to go further upstream: read small signals, see which ones repeat, anticipate what usually comes next, and offer one fitting move while it can still help.
+
+| Step | What it means | Where it lives |
+|---|---|---|
+| **Signal** | A small thing you said, did or skipped. | The [scan skill](skills/scan/SKILL.md) reads documents, conversation and connected tools. [Signal patterns](skills/scan/references/signal-patterns.md) map each signal to a framework with a confidence score. |
+| **Pattern** | One instance is a hypothesis. Three times, or two weeks running, is a strong indicator. | Confidence bands decide what happens: 80 to 100 propose an update, 60 to 79 propose with a caveat, 40 to 59 mention as possible, below 40 log only. |
+| **Anticipation** | A confirmed pattern turns its own early signs into a heads-up. | [Life domains](status/) with red, yellow and green status, people records and a decisions ledger give the agent the setup, not only the crash. |
+| **Guidance at the right time** | One move, paced to how you are today. | A state check comes first. Then the [response discerner](docs/response-discerner-pattern.md) picks the shape of the answer, and a [route](routes/) walks the right frameworks in order. |
+
+Pacing is part of the help. On a calm day the agent can give a full read. When you are wound up it leads with warmth and offers one insight at most. When you are flat it stays gentle. When you have energy it goes deeper. In a crisis it stops analyzing and just shows up. The same insight lands or bounces depending on when it arrives.
+
+Nothing gets remembered behind your back. The agent proposes one line at a time, with the evidence and a confidence score, and writes only after you say yes.
+
+## When to use it
+
+- You keep hitting the same wall (putting something off, a loop of overthinking, the same kind of conflict) and want your agent to notice it before you do.
+- You have circled one decision for weeks and want a structured way to see what is actually in the way.
+- You want a morning briefing that knows how you are doing, not only what is on your calendar.
+- You are building your own agent and want a tested vocabulary of patterns, routes and response shapes instead of starting from a blank prompt.
+
+It is a reflection toolkit. It is not a diagnosis, therapy, or a crisis service.
+
+## Three ways to use it
+
+**1. Hand the link to your agent.** No install, and you do not have to read any of it. Paste this to the agent you already use:
+
+```
+Read https://github.com/TaylorONeal/mirror-palace and build in what fits how I work.
+Start with docs/FOR-YOUR-AGENT.md. Ask before writing anything about me.
+```
+
+A good agent picks the few frameworks that fit you, sets up the signal and confidence rules, checks your state before advising, and keeps your notes in your own private space. [`docs/FOR-YOUR-AGENT.md`](docs/FOR-YOUR-AGENT.md) is written for that agent.
+
+**2. Install the skills.** Three skills (scan, setup, create-framework) install with one command. See [Install the skills](#install-the-skills).
+
+**3. Browse and borrow.** Every framework is four plain markdown files: theory, a worksheet, an agent prompt and a routing card. Start at [`index.md`](index.md) or the [routes](routes/).
 
 ---
 
@@ -442,8 +497,8 @@ If you recognize your work in here and feel it needs a credit, reach out. The fr
 
 ## More from me
 
-I'm Taylor O'Neal. I work in product and analytics, teach at Miami University, and put the
-tools I actually use into the open.
+I'm Taylor O'Neal. I work in product and analytics, previously taught digital analytics and
+product management at Miami University, and put the tools I actually use into the open.
 
 - [tayloroneal.com](https://www.tayloroneal.com) for what I'm working on and how to reach me
 - [@businesstaylor](https://x.com/businesstaylor) on X, where I post build notes
