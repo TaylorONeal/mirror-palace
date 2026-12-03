@@ -10,6 +10,8 @@ The authoritative current-state references are always [`README.md`](../README.md
 
 | Doc | What It Covers |
 |-----|----------------|
+| [FOR-YOUR-AGENT.md](FOR-YOUR-AGENT.md) | For an agent someone handed this repo to: what to read, what to build in, and the rules that do not bend |
+| [visuals/](visuals/) | Eight phone-sized frames and a card that show signal, pattern, anticipation and guidance with invented sample data |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | The six layers, data flow, agent orchestration, memory hierarchy, integration points |
 | [HOW-IT-WORKS.md](HOW-IT-WORKS.md) | The memory architecture, retrieval system, and continuous learning loop |
 | [WHY.md](WHY.md) | The problem Mirror Palace solves and why it exists |
