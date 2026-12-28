@@ -46,6 +46,17 @@ Define the safety and governance baseline for handling sensitive personal contex
 
 ## 5. Privacy Controls
 
+### Optional felt-sense check
+
+These rules take precedence over route sequencing and ordinary logging defaults for this check. Apply them to the [route](../routes/emotional-signal-unclear.md) and [standalone prompt](../frameworks/somatic/embodied-awareness/agent-prompt.md).
+
+- Interrupt the check for immediate danger. Ask directly about safety when unclear. For imminent harm or emergency symptoms, urge local emergency help now. Never delay care, recommend medication changes or claim to have contacted help. See [NIMH guidance](https://www.nimh.nih.gov/health/find-help) and [NHS chest pain guidance](https://www.nhs.uk/symptoms/chest-pain/).
+- Stop on withdrawal, panic, dissociation, flashbacks, worsening pain or distress. Offer external orientation only if welcome and stop if it worsens discomfort. See [VA grounding guidance](https://www.ptsd.va.gov/professional/treat/care/toolkits/police/managingStrategies.asp).
+- Respect trauma history, neurodivergence, alexithymia, disability and individual preference without requiring disclosure. Provide accessible options. Do not infer avoidance or a diagnosis from language, silence or sensation.
+- Keep consent local to the current interaction. No feature telemetry, persistent preferences, body reports, latency measurements, scores or memory writes. Evaluate only [synthetic cases](felt-sense-cases.md). Record fixture IDs, revision and pass/fail only.
+
+### General controls
+
 - PII redaction pipeline for logs/analytics.
 - Consent checkpoints before writes/integrations.
 - Scoped connector permissions and revocation.

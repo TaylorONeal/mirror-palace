@@ -42,7 +42,7 @@ Needs & Feelings first because shame language is almost always muddy -- the user
 
 - The user needs immediate stabilization (crisis, active self-harm risk). Lead with presence, not frameworks.
 - The shame is an appropriate signal about genuinely harmful behavior. Defusion from appropriate guilt is different from defusion from shame spirals.
-- The user has done ACT-style work many times and it's become an intellectual exercise rather than a felt shift. Consider Embodied Awareness or Subconscious Repatterning instead.
+- If the user says ACT isn't helping, ask what would be useful instead. Give practical help directly. If they want help finding words, offer [Emotional Signal Unclear](emotional-signal-unclear.md). No felt shift is required.
 
 ## Stop If
 

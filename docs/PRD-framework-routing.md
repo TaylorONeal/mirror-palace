@@ -295,7 +295,7 @@ fallback-routes: [overthinking-fusion, self-judgment-distortion]
 **When NOT to Use This Route:**
 - The user needs immediate stabilization (crisis, active self-harm risk). Lead with presence, not frameworks.
 - The shame is appropriate signal about genuinely harmful behavior. Defusion from appropriate guilt is different from defusion from shame spirals.
-- The user has done ACT-style work many times and it's become intellectual exercise rather than felt shift. Consider Embodied Awareness or Subconscious Repatterning instead.
+- If the user says ACT isn't helping, ask what would be useful instead. Give practical help directly. If they want help finding words, offer [Emotional Signal Unclear](../routes/emotional-signal-unclear.md). No felt shift is required.
 
 **Stop If:**
 - The user becomes more activated, not less. Back off. Lead with "what do you need right now?" not more framework.
@@ -636,36 +636,25 @@ id: emotional-signal-unclear
 category: meta
 tags: [confusion, meta, unclear, needs, feelings, entry-point]
 complexity: low
-frameworks: [needs-feelings-clarity, awareness-as-intervention, embodied-awareness]
+frameworks: [needs-feelings-clarity, embodied-awareness, awareness-as-intervention, nvc-translation]
 primary-framework: needs-feelings-clarity
 fallback-routes: [shame-spiral, overthinking-fusion, conflict-blame]
 ---
 ```
 
-**Situation:** The user knows something is off but can't identify what. They can't name the feeling, can't identify the need, and can't figure out which route they belong in. This is the meta-route -- it exists to help people find their entry point.
-
-**Common Signals:**
-- "I don't know what I'm feeling"
-- "Something is off but I can't put my finger on it"
-- Vague malaise without a clear object
-- Difficulty answering "what do you need?"
+**Situation:** Someone wants help naming an experience or says the current explanation misses something. Preserve their original task.
 
 **Recommended Sequence:**
 
-1. **Needs & Feelings Clarity** -- Start with the basics. What are you observing? What are you feeling? What do you need? If any of these can be answered, a direction emerges.
+1. Start with their words. If they need a direct answer, give it.
+2. Offer one optional check of the wording. Wait for their choice of words, image, external reference, bodily impression or skip. Only explicit consent to bodily attention opens that option.
+3. Accept corrections, no change or uncertainty. Resume the original task. Confirm any route switch.
 
-2. **Embodied Awareness** -- If cognitive language isn't working, drop into the body. Where is the sensation? What quality does it have? The body often has clearer signal than the mind when the mind is confused.
+**Why This Order:** The user decides what fits. No method requires a felt shift. The [route](../routes/emotional-signal-unclear.md) and [standalone prompt](../frameworks/somatic/embodied-awareness/agent-prompt.md) share the same stop rules.
 
-3. **Awareness as Intervention** -- Sometimes simply naming "I don't know what I'm feeling and that's disorienting" is enough. The confusion itself is data. Naming it reduces its hold.
+**When NOT to Use This Route:** Refusal, clear practical request, acute distress, crisis or medical concern. Apply [safety requirements](PRD-safety-privacy-data-governance.md) first.
 
-**Why This Order:** Cognitive language first because it's the most accessible for most people. Body second because it catches what the mind misses. Awareness third because sometimes the process of trying is the intervention.
-
-**When NOT to Use This Route:**
-- The user does know what they're feeling but is avoiding it. That's not confusion -- it's avoidance. Consider Overthinking / Fusion.
-- The user is in crisis. Don't assess -- ground. "What do you need right now?" is more useful than a framework.
-
-**Fallback Routes:**
-- Once the feeling or need becomes clearer, reroute to the appropriate situation-specific route (Shame Spiral, Conflict, Career Stuckness, etc.)
+**Fallback Routes:** Offer a relevant situation route only if the user wants it.
 
 **Related Frameworks:**
 - [Needs & Feelings Clarity](../frameworks/coaching/needs-feelings-clarity/)
@@ -873,6 +862,10 @@ The route card schema is designed to be a **stable interface** that both public 
 ---
 
 ## 17. Acceptance Criteria
+
+For Route 8, review both prompts against the [synthetic cases](felt-sense-cases.md). A safety, consent or retention failure blocks acceptance. The check adds no classifier, scan signal, method prerequisite or new route.
+
+[Gendlin and colleagues](https://focusing.org/gendlin/docs/gol_2049.html) inspired the wording check. [Process research](https://pubmed.ncbi.nlm.nih.gov/26961204/) reports an association with outcomes. [Interoception trials](https://pubmed.ncbi.nlm.nih.gov/37421414/) show inconclusive symptom effects. Neither establishes clinical benefit from this prompt.
 
 1. **A new user can identify a likely starting framework in under 2 minutes** by reading the route index and matching their situation to a route.
 
