@@ -1,4 +1,6 @@
 #!/bin/bash
+# Git passes the pushed refs on stdin; keep them for the privacy check below.
+PUSHED_REFS=$(cat)
 # ============================================================
 # Mirror Palace Pre-Push Hook
 # Final safety gate before anything reaches GitHub.
@@ -84,5 +86,12 @@ if echo "$REMOTE" | grep -qi "mirror-palace"; then
     echo -e "${GREEN}All clear.${NC} No personal data in tracked files."
     echo ""
 fi
+
+# Private details and working notes in what this branch adds.
+if [ -n "$PUSHED_REFS" ]; then
+  printf '%s\n' "$PUSHED_REFS" | "$(dirname "$0")/check-private-info-pre-push" "$@"
+else
+  "$(dirname "$0")/check-private-info-pre-push" "$@" </dev/null
+fi || exit 1
 
 exit 0
