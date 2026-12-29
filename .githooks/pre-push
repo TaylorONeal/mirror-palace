@@ -88,6 +88,10 @@ if echo "$REMOTE" | grep -qi "mirror-palace"; then
 fi
 
 # Private details and working notes in what this branch adds.
-printf '%s\n' "$PUSHED_REFS" | "$(dirname "$0")/check-private-info-pre-push" "$@" || exit 1
+if [ -n "$PUSHED_REFS" ]; then
+  printf '%s\n' "$PUSHED_REFS" | "$(dirname "$0")/check-private-info-pre-push" "$@"
+else
+  "$(dirname "$0")/check-private-info-pre-push" "$@" </dev/null
+fi || exit 1
 
 exit 0
